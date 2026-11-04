@@ -410,6 +410,15 @@ image: /assets/images/yanwei-fu.png
   <div class="media-group">
     <h3>Industry deployment</h3>
     <ul class="media-list">
+      <li id="text-guided-editing-patent" class="media-item">
+        <div class="media-meta">CN114943789B<br>Granted invention patent<time datetime="2026-01-09">Granted · January 9, 2026</time></div>
+        <div>
+          <h4><a href="https://patents.google.com/patent/CN114943789B/en">Text-guided image editing · granted patent cited in OpenAI’s U.S. patent</a></h4>
+          <p>I am a co-inventor of <em>Image processing method, model training method and related apparatus</em>, jointly held by Huawei Technologies and Fudan University and filed on <time datetime="2022-03-28">March 28, 2022</time>. The invention uses text to identify the object to edit, then combines editing-text features with features of the image region to preserve, enabling targeted image editing while retaining surrounding content.</p>
+          <p><strong>OpenAI’s U.S. patent US11983806B1, <em>Systems and methods for image generation with machine learning models</em>, cites CN114943789A</strong>—the published application that led to the granted patent CN114943789B. The OpenAI patent describes text-conditioned image generation and editing.</p>
+          <div class="recognition-links"><a href="https://patents.google.com/patent/CN114943789B/en">CN114943789B · granted patent ↗</a><a href="https://patents.google.com/patent/CN114943789A/en">CN114943789A · cited publication ↗</a><a href="https://patents.google.com/patent/US11983806B1/en#patentCitations">OpenAI US11983806B1 · citation record ↗</a><a href="https://patentimages.storage.googleapis.com/28/3e/84/5f2b06490a5097/US11983806.pdf#page=1">Original U.S. patent · PDF, p. 1 ↗</a></div>
+        </div>
+      </li>
       <li id="zits-huawei" class="media-item">
         <div class="media-meta">Huawei Mate 60<br>AI object removal</div>
         <div>

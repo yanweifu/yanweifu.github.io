@@ -413,6 +413,15 @@ description: 付彦伟，复旦大学大数据学院教授。研究聚焦有限�
   <div class="media-group">
     <h3>产业应用</h3>
     <ul class="media-list">
+      <li id="text-guided-editing-patent" class="media-item">
+        <div class="media-meta">CN114943789B<br>发明授权专利<time datetime="2026-01-09">授权于 2026 年 1 月 9 日</time></div>
+        <div>
+          <h4><a href="https://patents.google.com/patent/CN114943789B/zh">文本引导图像编辑：获 OpenAI 美国专利引用的授权发明专利</a></h4>
+          <p>我是《一种图像处理方法、模型训练方法及相关装置》的共同发明人，专利权人为华为技术有限公司与复旦大学，申请日为 <time datetime="2022-03-28">2022 年 3 月 28 日</time>。该发明通过文本定位待编辑对象，将编辑文本特征与图像中需保留区域的特征融合，实现定向图像编辑并保留周围内容。</p>
+          <p><strong>OpenAI 的美国专利 US11983806B1《Systems and methods for image generation with machine learning models》明确引用了本专利的公开文本 CN114943789A</strong>；该申请随后获授权，授权公告号为 CN114943789B。OpenAI 这项专利涉及文本条件引导的图像生成与编辑。</p>
+          <div class="recognition-links"><a href="https://patents.google.com/patent/CN114943789B/zh">CN114943789B · 授权专利 ↗</a><a href="https://patents.google.com/patent/CN114943789A/zh">CN114943789A · 被引公开文本 ↗</a><a href="https://patents.google.com/patent/US11983806B1/en#patentCitations">OpenAI US11983806B1 · 引证记录 ↗</a><a href="https://patentimages.storage.googleapis.com/28/3e/84/5f2b06490a5097/US11983806.pdf#page=1">美国专利原文 · PDF 第 1 页 ↗</a></div>
+        </div>
+      </li>
       <li id="zits-huawei" class="media-item">
         <div class="media-meta">华为 Mate 60<br>AI 消除</div>
         <div>
