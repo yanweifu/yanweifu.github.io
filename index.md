@@ -16,12 +16,13 @@ image: /assets/images/yanwei-fu.png
     </p>
     <p class="profile-bio">I study how machines learn and generalize from limited data. My research connects few-shot learning and statistical methods with generative models, 3D vision, robotics, and brain decoding.</p>
     <p class="profile-highlight"><strong>CVPR Tutorial Organizer &amp; Speaker, 2022–2024</strong><br>Three consecutive years · <a href="#tutorials">Topics &amp; talks →</a></p>
+    <p class="profile-highlight"><strong>I am currently not accepting interns, visiting students, or PhD students at Fudan University.</strong> <a href="#join">Recruitment update →</a></p>
     <div class="profile-links">
       <a href="mailto:yanweifu@fudan.edu.cn">Email</a>
       <a href="https://scholar.google.co.uk/citations?user=Vg54TcsAAAAJ&amp;hl=en">Google Scholar</a>
       <a href="https://dblp.org/pid/63/9065.html">DBLP</a>
       <a href="https://github.com/yanweifu">GitHub</a>
-      <a href="#join">Prospective students</a>
+      <a href="#join">Recruitment update</a>
     </div>
   </div>
   <figure class="profile-image">
@@ -1082,10 +1083,9 @@ image: /assets/images/yanwei-fu.png
 
 <section id="join" class="home-section" aria-labelledby="join-title">
   <div class="recruitment">
-    <h2 id="join-title">Prospective students &amp; visitors</h2>
-    <p>For research inquiries, doctoral applications, or summer visits, please contact <a href="mailto:yanweifu@fudan.edu.cn">yanweifu@fudan.edu.cn</a>. International students interested in summer internships are welcome to get in touch.</p>
-    <p lang="zh-CN"><strong>2026 年招生说明：</strong>本组仅在复旦大学大数据学院和上海创智学院招生。大数据学院科学硕士及直博生由学院统一招生，请先申请并获得学院 offer，再联系我；申请普博或暑期访问可提前联系。有兴趣研究统计稀疏性的本科生，也可联系孙鑫伟老师共同合作。</p>
-    <p lang="zh-CN"><strong>本组 2027年入学的普博博士名额已满。</strong></p>
+    <h2 id="join-title">Recruitment update &amp; academic exchange</h2>
+    <p><strong>December 2026 update:</strong> Having recently taken on a large number of students at both Shanghai Innovation Institute and Fudan University, I am <strong>currently not accepting new interns, visiting students, or PhD students at Fudan University</strong>. Thank you for your understanding.</p>
+    <p>For research collaborations and academic exchange, please contact <a href="mailto:yanweifu@fudan.edu.cn">yanweifu@fudan.edu.cn</a>.</p>
   </div>
   <div class="home-bottom"><a href="{{ '/Students.html' | relative_url }}">People &amp; alumni →</a><a href="{{ '/News.html' | relative_url }}">News archive →</a><a href="mailto:ztwztq2006@gmail.com">Alternative email</a></div>
 </section>
