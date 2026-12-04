@@ -93,37 +93,6 @@ image: /assets/images/yanwei-fu.png
 
 <section id="publications" class="home-section" aria-labelledby="publications-title">
   <div class="section-heading"><h2 id="publications-title">Selected publications</h2><a href="{{ '/Papers.html' | relative_url }}">Full publication list →</a></div>
-  <h3 id="aaai-2027-publications-title" class="publication-group-title">AAAI 2027 · Accepted papers</h3>
-  <ol class="publication-list" aria-labelledby="aaai-2027-publications-title">
-    <li id="mundineuro" class="publication">
-      <div class="publication-venue">AAAI 2027<span>Brain decoding</span></div>
-      <div>
-        <h4>MundiNeuro: Joint Audiovisual Brain Decoding from Synchronous EEG-fMRI with Open-Domain Naturalistic Stimuli</h4>
-        <p>Yichang Liu, Jianxiong Gao, Shufeng Nan, <strong>Yanwei Fu</strong>, Shouyan Wang</p>
-      </div>
-    </li>
-    <li id="phymo" class="publication">
-      <div class="publication-venue">AAAI 2027<span>Video generation</span></div>
-      <div>
-        <h4>PhyMo: Physical Motion Field Modeling for Joint Video Generation</h4>
-        <p>Ming Xie, Jiayang Xu, Qide Dong, Yuxiao Yang, Hao Du, Jianzong Wu, Majun Zhang, Fan Sun, <strong>Yanwei Fu</strong></p>
-      </div>
-    </li>
-    <li id="robossf" class="publication">
-      <div class="publication-venue">AAAI 2027<span>Robotics</span></div>
-      <div>
-        <h4>RoboSSF: Structured Semantic Foresight for Robust Robotic Manipulation</h4>
-        <p>Kuanning Wang, Ke Fan, Chenhao Qiu, Zeyu Shangguan, Yuqian Fu, Songen Gu, <strong>Yanwei Fu</strong>, Daniel Seita, Xiangyang Xue</p>
-      </div>
-    </li>
-    <li id="she" class="publication">
-      <div class="publication-venue">AAAI 2027<span>Agent safety</span></div>
-      <div>
-        <h4>SHE: Trajectory-driven Safety Harness Evolution for LLM Agents</h4>
-        <p>Wanying Qu, Qinghua Mao, Yu Li, Jiyao Liu, Xin Zhang, Dadi Guo, Yanxu Zhu, Qingyu Liu, Leitao Yuan, Shanfeng Zhu, <strong>Yanwei Fu</strong>, Jing Shao, Xia Hu, Dongrui Liu</p>
-      </div>
-    </li>
-  </ol>
   <h3 id="recent-publications-title" class="publication-group-title">Research highlights</h3>
   <ol class="publication-list" aria-labelledby="recent-publications-title">
     <li class="publication">
