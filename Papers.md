@@ -8,6 +8,23 @@ intro: Research publications in machine learning, computer vision, robotics, and
 Presentation types are marked as **Oral**, **Spotlight**, or **Highlight**. Linked labels open the conference program or author record.
 
 
+## 2027
+
+**Vision and Machine Learning:**
+
+* PhyMo: Physical Motion Field Modeling for Joint Video Generation. Ming Xie, Jiayang Xu, Qide Dong, Yuxiao Yang, Hao Du, Jianzong Wu, Majun Zhang, Fan Sun, Yanwei Fu. AAAI 2027 (accepted).
+
+* SHE: Trajectory-driven Safety Harness Evolution for LLM Agents. Wanying Qu, Qinghua Mao, Yu Li, Jiyao Liu, Xin Zhang, Dadi Guo, Yanxu Zhu, Qingyu Liu, Leitao Yuan, Shanfeng Zhu, Yanwei Fu, Jing Shao, Xia Hu, Dongrui Liu. AAAI 2027 (accepted).
+
+**Robotics:**
+
+* RoboSSF: Structured Semantic Foresight for Robust Robotic Manipulation. Kuanning Wang, Ke Fan, Chenhao Qiu, Zeyu Shangguan, Yuqian Fu, Songen Gu, Yanwei Fu, Daniel Seita, Xiangyang Xue. AAAI 2027 (accepted).
+
+**Brain:**
+
+* MundiNeuro: Joint Audiovisual Brain Decoding from Synchronous EEG-fMRI with Open-Domain Naturalistic Stimuli. Yichang Liu, Jianxiong Gao, Shufeng Nan, Yanwei Fu, Shouyan Wang. AAAI 2027 (accepted).
+
+
 ## 2026
 
 **Vision and Machine Learning:**
