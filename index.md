@@ -101,7 +101,7 @@ image: /assets/images/yanwei-fu.png
         <h4><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Gao_CineBrain_A_Large-Scale_Multi-Modal_Audiovisual_Brain_Dataset_for_Brain-Conditioned_Video_CVPR_2026_paper.html">CineBrain: A Large-Scale Multi-Modal Audiovisual Brain Dataset for Brain-Conditioned Video Generation</a></h4>
         <p>Jianxiong Gao, Yichang Liu, Baofeng Yang, Jianfeng Feng, <strong>Yanwei Fu</strong></p>
         <p><strong>First large-scale audiovisual brain dataset pairing time-aligned fMRI and EEG recordings.</strong></p>
-        <div class="publication-links"><a href="https://jianxgao.github.io/CineBrain/">Project</a><a href="https://huggingface.co/datasets/Fudan-fMRI/CineBrain">Dataset ↗</a><a class="presentation-tag" href="https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=111">Oral</a><span class="award-tag">Best Paper Award Candidate</span></div>
+        <div class="publication-links"><a href="https://jianxgao.github.io/CineBrain/">Project</a><a href="https://huggingface.co/datasets/Fudan-fMRI/CineBrain">Dataset ↗</a><a class="presentation-tag" href="https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=111">Oral</a><span class="award-tag">Best Paper Award Candidate</span><a href="#cinebrain-mirage">EPFL’s MIRAGE study (NeurIPS 2026)</a></div>
       </div>
     </li>
     <li class="publication">
@@ -877,6 +877,11 @@ image: /assets/images/yanwei-fu.png
           <h4><a href="https://rsipvision.com/CVPR2026-Sunday/">CineBrain: CVPR Daily cover feature and independent research adoption</a></h4>
           <p>CineBrain also presents <strong>the first systematic investigation of fMRI–EEG fusion for video reconstruction</strong>. Featured on the cover of the Sunday issue, with a five-page interview and review of our audiovisual brain decoding research (pp. 10–14).</p>
           <p><strong>The open dataset supports independent video and speech reconstruction research.</strong> Tongji University’s DynaMind (CVPR 2026) uses CineBrain for EEG-to-video experiments and describes Cine-Benchmark as “more comprehensive for naturalistic human-centric videos.” NeuroSonic (MICCAI 2026) uses the dataset for EEG-conditioned speech reconstruction.</p>
+          <p id="cinebrain-mirage"><strong>EPFL’s MIRAGE team used CineBrain to test whether a brain encoding model trained on CNeuroMod could predict responses in an independent dataset.</strong> They compared the model’s predictions with fMRI recordings from six CineBrain participants as they watched the first four episodes of season 7 of <em>The Big Bang Theory</em>. The team kept the encoder frozen and evaluated it both zero-shot and with a readout fitted for each participant. <a href="https://arxiv.org/html/2605.29850v2#A6.SS3">MIRAGE paper, Appendix F.3 ↗</a></p>
+          <figure>
+            <a href="https://mirage-brain.epfl.ch/assets/poster/MIRAGE_NeurIPS2026_poster.pdf#page=1"><img src="{{ '/assets/media/mirage-neurips-2026-cinebrain.png' | relative_url }}" width="435" height="325" loading="lazy" alt="MIRAGE’s mean Pearson correlation on CineBrain was 0.047 zero-shot and 0.109 with a participant-specific readout."></a>
+            <figcaption>Right-hand plot from panel 5 of <a href="https://mirage-brain.epfl.ch/assets/poster/MIRAGE_NeurIPS2026_poster.pdf#page=1">EPFL’s MIRAGE poster at NeurIPS 2026 ↗</a>. The two groups on the right show CineBrain results.</figcaption>
+          </figure>
           <p>Brain–Computer Interface Community published a Chinese-language overview on July 8, 2026, archived by X-Techcon.</p>
           <div class="recognition-links"><a href="https://rsipvision.com/CVPR2026-Sunday/">Cover &amp; full issue ↗</a><a href="https://rsipvision.com/CVPR2026-Sunday/10/">Feature article ↗</a><a href="https://www.jiangtongli.me/uploads/papers/2026-CVPR-DynaMind.pdf">DynaMind · Dataset &amp; benchmark adoption ↗</a><a href="https://papers.miccai.org/miccai-2026/0711-Paper4295.html">NeuroSonic · Speech reconstruction ↗</a><a href="https://www.x-techcon.com/article/161149.html">BCI Community · Chinese overview ↗</a></div>
         </div>

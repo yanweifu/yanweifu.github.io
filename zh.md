@@ -104,7 +104,7 @@ description: 付彦伟，复旦大学大数据学院教授。研究聚焦有限�
         <h4><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Gao_CineBrain_A_Large-Scale_Multi-Modal_Audiovisual_Brain_Dataset_for_Brain-Conditioned_Video_CVPR_2026_paper.html">CineBrain: A Large-Scale Multi-Modal Audiovisual Brain Dataset for Brain-Conditioned Video Generation</a></h4>
         <p>Jianxiong Gao, Yichang Liu, Baofeng Yang, Jianfeng Feng, <strong>Yanwei Fu</strong></p>
         <p><strong>首个在视听观看过程中同步采集 fMRI 与 EEG 的大规模脑数据集。</strong></p>
-        <div class="publication-links"><a href="https://jianxgao.github.io/CineBrain/">项目主页</a><a href="https://huggingface.co/datasets/Fudan-fMRI/CineBrain">开放数据集 ↗</a><a class="presentation-tag" href="https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=111">Oral / 口头报告</a><span class="award-tag">最佳论文奖候选</span></div>
+        <div class="publication-links"><a href="https://jianxgao.github.io/CineBrain/">项目主页</a><a href="https://huggingface.co/datasets/Fudan-fMRI/CineBrain">开放数据集 ↗</a><a class="presentation-tag" href="https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=111">Oral / 口头报告</a><span class="award-tag">最佳论文奖候选</span><a href="#cinebrain-mirage">EPFL 的 MIRAGE 研究（NeurIPS 2026）</a></div>
       </div>
     </li>
     <li class="publication">
@@ -880,6 +880,11 @@ description: 付彦伟，复旦大学大数据学院教授。研究聚焦有限�
           <h4><a href="https://rsipvision.com/CVPR2026-Sunday/">CineBrain：CVPR Daily 封面报道与独立团队采用</a></h4>
           <p><strong>首次系统探索融合 fMRI 与 EEG 进行视频重建</strong>，并登上周日刊封面，获五页专题专访与评述（第 10–14 页），介绍团队融合视听感知与多模态脑信号的脑解码研究。</p>
           <p><strong>开放数据集已支持独立团队的视频与语音重建研究</strong>。同济大学的 DynaMind（CVPR 2026）采用 CineBrain 开展 EEG-to-video 实验，并评价 Cine-Benchmark 对自然、以人为中心的视频评测更全面；NeuroSonic（MICCAI 2026）将其用于 EEG 条件下的语音重建。</p>
+          <p id="cinebrain-mirage"><strong>洛桑联邦理工学院（EPFL）的 MIRAGE 团队用 CineBrain 检验在 CNeuroMod 上训练的脑编码模型能否跨数据集预测脑活动。</strong>团队将模型预测与 6 位 CineBrain 受试者观看《生活大爆炸》第 7 季前 4 集时的 fMRI 实测信号进行比较。实验固定编码器参数，分别评估零样本预测和为每位受试者单独拟合读出层后的预测。<a href="https://arxiv.org/html/2605.29850v2#A6.SS3">MIRAGE 论文附录 F.3 ↗</a></p>
+          <figure>
+            <a href="https://mirage-brain.epfl.ch/assets/poster/MIRAGE_NeurIPS2026_poster.pdf#page=1"><img src="{{ '/assets/media/mirage-neurips-2026-cinebrain.png' | relative_url }}" width="435" height="325" loading="lazy" alt="在 CineBrain 上，MIRAGE 预测与实测信号的平均 Pearson 相关系数在零样本条件下为 0.047，按受试者拟合读出层后为 0.109。"></a>
+            <figcaption>右侧两组柱形展示 CineBrain 的结果。图源见 <a href="https://mirage-brain.epfl.ch/assets/poster/MIRAGE_NeurIPS2026_poster.pdf#page=1">EPFL 团队的 NeurIPS 2026 海报第 5 部分右图 ↗</a>。</figcaption>
+          </figure>
           <p>脑机接口社区于 2026 年 7 月 8 日刊发 CineBrain 专题解读，全文收录于科技区角。</p>
           <div class="recognition-links"><a href="https://rsipvision.com/CVPR2026-Sunday/">封面与完整刊物 ↗</a><a href="https://rsipvision.com/CVPR2026-Sunday/10/">专题文章 ↗</a><a href="https://www.jiangtongli.me/uploads/papers/2026-CVPR-DynaMind.pdf">DynaMind 数据与评测采用 ↗</a><a href="https://papers.miccai.org/miccai-2026/0711-Paper4295.html">NeuroSonic 语音重建研究 ↗</a><a href="https://www.x-techcon.com/article/161149.html">脑机接口社区专题解读 ↗</a></div>
         </div>
