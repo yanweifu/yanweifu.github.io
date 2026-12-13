@@ -118,7 +118,7 @@ image: /assets/images/yanwei-fu.png
         <h4><a href="https://sixiaozheng.github.io/VerseCrafter_page/">VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control</a></h4>
         <p>Sixiao Zheng, Minghao Yin, Wenbo Hu, Xiaoyu Li, Ying Shan, <strong>Yanwei Fu</strong></p>
         <p>To our knowledge, this is <strong>the first dynamic, realistic video world model with explicit 4D geometric control over camera and multi-object motion.</strong></p>
-        <div class="publication-links"><a href="https://arxiv.org/abs/2601.05138">Paper</a><a href="https://sixiaozheng.github.io/VerseCrafter_page/">Project &amp; code</a></div>
+        <div class="publication-links"><a href="https://arxiv.org/abs/2601.05138">Paper</a><a href="https://sixiaozheng.github.io/VerseCrafter_page/">Project &amp; code</a><a href="#versecrafter">Cinematography with Auteur (NeurIPS 2026)</a></div>
       </div>
     </li>
     <li class="publication">
@@ -577,8 +577,9 @@ image: /assets/images/yanwei-fu.png
         <div>
           <h4><a href="https://sixiaozheng.github.io/VerseCrafter_page/">VerseCrafter: 4D geometric control of camera and multiple moving objects</a></h4>
           <p>To our knowledge, <strong>VerseCrafter is the first dynamic, realistic video world model with explicit 4D geometric control over camera and multi-object motion</strong>. Developed with Tencent ARC Lab and collaborators, it provides a Blender interface for interactively designing these trajectories.</p>
+          <p><strong>The Auteur team (NeurIPS 2026) used VerseCrafter to turn a still image into a cinematic shot</strong> guided by actor and camera trajectories. In the first demo, two people sit facing each other as the framing shifts from an over-the-shoulder view to a close-up of the person opposite. The team also used VerseCrafter to render every clip in a blind study. Only the camera path changed within each pair, so 24 viewers could judge which shot looked more professionally filmed and which better followed the camera instructions.</p>
           <p>Featured by Ji Qizhixin (机器之心), with the article available through the outlet’s Tencent Cloud account.</p>
-          <div class="recognition-links"><a href="https://sixiaozheng.github.io/VerseCrafter_page/">Project &amp; Blender interface ↗</a><a href="https://arxiv.org/abs/2601.05138">Research paper ↗</a><a href="https://github.com/TencentARC/VerseCrafter">Code &amp; models ↗</a><a href="https://cloud.tencent.com/developer/article/2622259">Ji Qizhixin feature ↗</a></div>
+          <div class="recognition-links"><a href="https://cyberiada.github.io/Auteur/#pipeline-section">Watch the over-the-shoulder demo ↗</a><a href="https://arxiv.org/html/2606.01900v4#S3.SS3">Auteur paper · VerseCrafter integration ↗</a><a href="https://sixiaozheng.github.io/VerseCrafter_page/">Project &amp; Blender interface ↗</a><a href="https://arxiv.org/abs/2601.05138">Research paper ↗</a><a href="https://github.com/TencentARC/VerseCrafter">Code &amp; models ↗</a><a href="https://cloud.tencent.com/developer/article/2622259">Ji Qizhixin feature ↗</a></div>
         </div>
       </li>
     </ul>

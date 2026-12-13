@@ -121,7 +121,7 @@ description: 付彦伟，复旦大学大数据学院教授。研究聚焦有限�
         <h4><a href="https://sixiaozheng.github.io/VerseCrafter_page/">VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control</a></h4>
         <p>Sixiao Zheng, Minghao Yin, Wenbo Hu, Xiaoyu Li, Ying Shan, <strong>Yanwei Fu</strong></p>
         <p>据我们所知，这是<strong>首个通过显式 4D 几何协同控制相机与多物体运动的动态真实视频世界模型。</strong></p>
-        <div class="publication-links"><a href="https://arxiv.org/abs/2601.05138">论文</a><a href="https://sixiaozheng.github.io/VerseCrafter_page/">项目与代码</a></div>
+        <div class="publication-links"><a href="https://arxiv.org/abs/2601.05138">论文</a><a href="https://sixiaozheng.github.io/VerseCrafter_page/">项目与代码</a><a href="#versecrafter">Auteur 运镜案例（NeurIPS 2026）</a></div>
       </div>
     </li>
     <li class="publication">
@@ -580,8 +580,9 @@ description: 付彦伟，复旦大学大数据学院教授。研究聚焦有限�
         <div>
           <h4><a href="https://sixiaozheng.github.io/VerseCrafter_page/">VerseCrafter：四维几何控制，让视频生成精准运镜、协同控物</a></h4>
           <p>据我们所知，<strong>VerseCrafter 是首个通过显式 4D 几何协同控制相机与多物体运动的动态真实视频世界模型</strong>。与腾讯 ARC Lab 等合作研发，并提供 Blender 交互界面，便于设计运镜和物体运动。</p>
+          <p><strong>Auteur 团队（NeurIPS 2026）用 VerseCrafter 将一张静态图像转化为电影镜头</strong>，通过人物和相机轨迹控制画面。首段演示中，两人相对而坐，画面从过肩镜头过渡到对面人物的特写。团队还用 VerseCrafter 统一渲染盲测中的所有短片，每对短片只改变相机轨迹，由 24 名观众分别判断哪个镜头拍得更专业、哪个更符合运镜指令。</p>
           <p>研究获《机器之心》专题报道，文章可通过该媒体在腾讯云的同步发表页阅读。</p>
-          <div class="recognition-links"><a href="https://sixiaozheng.github.io/VerseCrafter_page/">项目与 Blender 界面 ↗</a><a href="https://arxiv.org/abs/2601.05138">研究论文 ↗</a><a href="https://github.com/TencentARC/VerseCrafter">代码与模型 ↗</a><a href="https://cloud.tencent.com/developer/article/2622259">《机器之心》专题报道 ↗</a></div>
+          <div class="recognition-links"><a href="https://cyberiada.github.io/Auteur/#pipeline-section">观看短片：从过肩镜头到人物特写 ↗</a><a href="https://arxiv.org/html/2606.01900v4#S3.SS3">Auteur 论文 · VerseCrafter 的用法 ↗</a><a href="https://sixiaozheng.github.io/VerseCrafter_page/">项目与 Blender 界面 ↗</a><a href="https://arxiv.org/abs/2601.05138">研究论文 ↗</a><a href="https://github.com/TencentARC/VerseCrafter">代码与模型 ↗</a><a href="https://cloud.tencent.com/developer/article/2622259">《机器之心》专题报道 ↗</a></div>
         </div>
       </li>
     </ul>
