@@ -16,7 +16,7 @@ image: /assets/images/yanwei-fu.png
     </p>
     <p class="profile-bio">I study how machines learn and generalize from limited data. My research connects few-shot learning and statistical methods with generative models, 3D vision, robotics, and brain decoding.</p>
     <p class="profile-highlight"><strong>CVPR Tutorial Organizer &amp; Speaker, 2022–2024</strong><br>Three consecutive years · <a href="#tutorials">Topics &amp; talks →</a></p>
-    <p class="profile-highlight"><strong>I am currently not accepting interns, visiting students, or PhD students at Fudan University.</strong> <a href="#join">Recruitment update →</a></p>
+    <p class="profile-highlight"><strong>I am accepting only self-funded interns and currently not accepting visiting students or PhD students at Fudan University.</strong> <a href="#join">Recruitment update →</a></p>
     <div class="profile-links">
       <a href="mailto:yanweifu@fudan.edu.cn">Email</a>
       <a href="https://scholar.google.co.uk/citations?user=Vg54TcsAAAAJ&amp;hl=en">Google Scholar</a>
@@ -1090,7 +1090,7 @@ image: /assets/images/yanwei-fu.png
 <section id="join" class="home-section" aria-labelledby="join-title">
   <div class="recruitment">
     <h2 id="join-title">Recruitment update &amp; academic exchange</h2>
-    <p><strong>December 2026 update:</strong> Having recently taken on a large number of students at both Shanghai Innovation Institute and Fudan University, I am <strong>currently not accepting new interns, visiting students, or PhD students at Fudan University</strong>. Thank you for your understanding.</p>
+    <p><strong>December 2026 update:</strong> Having recently taken on a large number of students at both Shanghai Innovation Institute and Fudan University, I am <strong>accepting only self-funded interns and currently not accepting visiting students or PhD students at Fudan University</strong>. Thank you for your understanding.</p>
     <p>For research collaborations and academic exchange, please contact <a href="mailto:yanweifu@fudan.edu.cn">yanweifu@fudan.edu.cn</a>.</p>
   </div>
   <div class="home-bottom"><a href="{{ '/Students.html' | relative_url }}">People &amp; alumni →</a><a href="{{ '/News.html' | relative_url }}">News archive →</a><a href="mailto:ztwztq2006@gmail.com">Alternative email</a></div>

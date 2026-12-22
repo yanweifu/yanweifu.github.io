@@ -19,7 +19,7 @@ description: 付彦伟，复旦大学大数据学院教授。研究聚焦有限�
     <p class="profile-bio">我的研究围绕人工智能的核心问题：如何让机器在有限数据下学会新概念、迁移知识并可靠泛化。以小样本学习与统计方法为基础，我将这一主线推进至生成模型、三维视觉、具身智能与脑解码，连接学习理论、视觉感知和真实世界应用，并通过国际合作探索机器学习在气候科学等领域的价值。</p>
     <p class="profile-credentials"><strong>国家自然科学奖二等奖</strong>（第四完成人） · <strong>IEEE ICME 最佳论文奖</strong> · CVPR 最佳论文奖入围与候选 · Wiley Top Viewed Article</p>
     <p class="profile-highlight"><strong>连续三年组织 CVPR Tutorial 并作教程报告</strong><br>2022–2024 · <a href="#tutorials">查看主题与报告 →</a></p>
-    <p class="profile-highlight"><strong>近期暂不在复旦大学招收实习生、访问学生及博士生。</strong><a href="#join">招生说明 →</a></p>
+    <p class="profile-highlight"><strong>在复旦大学仅招收自筹经费的实习生，近期暂不招收访问学生及博士生。</strong><a href="#join">招生说明 →</a></p>
     <div class="profile-links">
       <a href="mailto:yanweifu@fudan.edu.cn">电子邮箱</a>
       <a href="https://scholar.google.co.uk/citations?user=Vg54TcsAAAAJ&amp;hl=en">Google Scholar</a>
@@ -1093,7 +1093,7 @@ description: 付彦伟，复旦大学大数据学院教授。研究聚焦有限�
 <section id="join" class="home-section" aria-labelledby="join-title">
   <div class="recruitment">
     <h2 id="join-title">招生说明与学术交流</h2>
-    <p><strong>近期招生说明（2026 年 12 月更新）：</strong>由于近期在上海创智学院和复旦大学招收的学生较多，我目前<strong>暂不在复旦大学招收实习生、访问学生及博士生</strong>。感谢理解。</p>
+    <p><strong>近期招生说明（2026 年 12 月更新）：</strong>由于近期在上海创智学院和复旦大学招收的学生较多，我目前<strong>在复旦大学仅招收自筹经费的实习生，暂不招收访问学生及博士生</strong>。感谢理解。</p>
     <p>科研合作与学术交流，请联系 <a href="mailto:yanweifu@fudan.edu.cn">yanweifu@fudan.edu.cn</a>。</p>
   </div>
   <div class="home-bottom"><a href="{{ '/Students.html' | relative_url }}">学生与校友 →</a><a href="{{ '/News.html' | relative_url }}">历史动态 →</a><a href="mailto:ztwztq2006@gmail.com">备用邮箱</a></div>
