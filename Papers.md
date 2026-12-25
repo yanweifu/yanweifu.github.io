@@ -12,15 +12,31 @@ Presentation types are marked as **Oral**, **Spotlight**, or **Highlight**. Link
 
 **Vision and Machine Learning:**
 
+* SartorAI: Multimodal Garment Pattern Generation and Editing with Tokenized Geometry. Ming Li, Evie Jiayun Gu, Hui Shan, Changli Wu, Yuxuan Chen, Zhen Chen, Yanwei Fu, Xiangru Huang. ICLR 2027 (accepted).
+
+* AffineTok: Semantic Affine Consistency for Diffusion-Friendly Visual Tokenizer. Junqiu Yu, Pandeng Li, Yikai Wang, Jiaxing Zhao, Yujie Wei, Kaixun Jiang, Quanhao Li, Hong-Tao Yu, Zhihang Liu, Zhaohe Liao, Junjie Zhou, Yun Zheng, Yu Liu, Yanwei Fu. ICLR 2027 (accepted).
+
+* PP-CFG: Polarity-Preserving Guidance for Controllable Few-Step Image and Video Generation. Junyi He, Xu Peng, Chengming Xu, Sixiao Zheng, Donghao Luo, Chao Wen, Peng TANG, Xijie Huang, Chengjie Wang, Yanwei Fu. ICLR 2027 (accepted).
+
+* SwiftDLM: From Trajectory Imitation to Self-Exploration in Diffusion Language Models. Yanxiao Sun, Jiafu Wu, Yun Cao, Jinlong Peng, Jian Li, Weijian Cao, Donghao Luo, Chengjie Wang, Yanwei Fu, Yabiao Wang. ICLR 2027 (accepted).
+
 * PhyMo: Physical Motion Field Modeling for Joint Video Generation. Ming Xie, Jiayang Xu, Qide Dong, Yuxiao Yang, Hao Du, Jianzong Wu, Majun Zhang, Fan Sun, Yanwei Fu. AAAI 2027 (accepted).
 
 * SHE: Trajectory-driven Safety Harness Evolution for LLM Agents. Wanying Qu, Qinghua Mao, Yu Li, Jiyao Liu, Xin Zhang, Dadi Guo, Yanxu Zhu, Qingyu Liu, Leitao Yuan, Shanfeng Zhu, Yanwei Fu, Jing Shao, Xia Hu, Dongrui Liu. AAAI 2027 (accepted).
 
 **Robotics:**
 
+* Vela: Large-Scale Vision-Language-Action Pretraining with Compact Action Curve Parametrization. Yifan Li, Jiaxu Wang, Dongming Wu, Yicheng Jiang, Ryan Ji, Xiangyu Yue, Yanwei Fu. ICLR 2027 (accepted).
+
+* HIPPOVLA: Integrating Short-Term Visual Memory into Vision-Language-Action Policies. Shanming Yao, Yuancong Liang, Mingquan Liu, Weijie Zhao, Qi Deng, Xinglei Yu, Bo Yue, Sixu Lin, Bolun Wang, Peng Zhou, Yanwei Fu, Guiliang Liu, Simo Wu. ICLR 2027 (accepted).
+
+* AWAM: Active Trajectory-Conditioned View Imagination for Robust Robot Manipulation. Jiawei Geng, Zhenyang Liu, Yuzheng Wu, Yanwei Fu. ICLR 2027 (accepted).
+
 * RoboSSF: Structured Semantic Foresight for Robust Robotic Manipulation. Kuanning Wang, Ke Fan, Chenhao Qiu, Zeyu Shangguan, Yuqian Fu, Songen Gu, Yanwei Fu, Daniel Seita, Xiangyang Xue. AAAI 2027 (accepted).
 
 **Brain:**
+
+* CortexLink: Reconstructing Long Videos from fMRI with Event-Level Semantic Consensus and Continuous Geometry. Xiaoquan Shen, Yundan Chen, Fanqi Shen, Jingyang Huo, Jiaxuan Chen, Yanwei Fu, Gang Pan. ICLR 2027 (accepted).
 
 * MundiNeuro: Joint Audiovisual Brain Decoding from Synchronous EEG-fMRI with Open-Domain Naturalistic Stimuli. Yichang Liu, Jianxiong Gao, Shufeng Nan, Yanwei Fu, Shouyan Wang. AAAI 2027 (accepted).
 
